@@ -1,0 +1,41 @@
+bad;adj;xau;This is a bad idea.;0
+beautiful;adj;xinh dep;The flowers are very beautiful.;0
+book;noun;quyen sach;This is my favorite book.;0
+carefully;adv;can than;He drives carefully in the rain.;0
+cat;noun;con meo;My cat is sleeping on the sofa.;1
+chair;noun;cai ghe;She sat on the chair.;0
+city;noun;thanh pho;Ho Chi Minh City is very busy.;0
+cold;adj;lanh;The water is too cold to swim.;0
+computer;noun;may tinh;My computer is very fast.;0
+country;noun;dat nuoc;Vietnam is a beautiful country.;0
+dog;noun;con cho;The dog is running in the park.;1
+drink;verb;uong;He drinks coffee in the morning.;0
+early;adv;som;I wake up early every day.;0
+eat;verb;an;We eat rice every day.;0
+fast;adj;nhanh;This car is very fast.;0
+go;verb;di;We go to the park on Sundays.;0
+good;adj;tot;He is a good boy.;0
+happy;adj;vui ve;I am happy today.;0
+hot;adj;nong;It is very hot today.;0
+late;adv;muon;He arrived late for the meeting.;0
+listen;verb;nghe;She listens to music while cooking.;0
+loudly;adv;to tieng;The children are singing loudly.;0
+music;noun;am nhac;I love listening to music.;0
+pen;noun;cay but;I write with a blue pen.;0
+phone;noun;dien thoai;I called my friend on the phone.;0
+play;verb;choi;They play football after school.;0
+quickly;adv;nhanh chong;She runs quickly to catch the bus.;0
+read;verb;doc;I read books in my free time.;0
+run;verb;chay;I run every morning to stay healthy.;0
+sad;adj;buon;She looks sad this morning.;0
+school;noun;truong hoc;I go to school every day.;0
+silently;adv;lang le;She left the room silently.;0
+sleep;verb;ngu;The baby is sleeping now.;0
+slow;adj;cham;The turtle moves very slow.;0
+student;noun;hoc sinh;The student is reading a book.;0
+study;verb;hoc;She studies English at school.;0
+table;noun;cai ban;The table is made of wood.;0
+teacher;noun;giao vien;My teacher is very kind.;0
+watch;verb;xem;I watch TV every night.;0
+work;verb;lam viec;My father works in an office.;0
+write;verb;viet;He writes a letter to his friend.;0
